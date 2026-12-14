@@ -50,7 +50,7 @@ jobs:
           key: optimized-images-${{ hashFiles('src/**/*.png', 'src/**/*.jpg', 'src/**/*.webp') }}
           restore-keys: optimized-images-
       - run: npm run build
-      - uses: treosh/lighthouse-ci-action@v12
+      - uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: .lighthouserc.cjs
           temporaryPublicStorage: true
